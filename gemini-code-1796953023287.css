@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+body {
+  background-color: #0f0f1a;
+  color: #ffffff;
+  font-family: 'Pretendard', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.game-wrapper {
+  width: 380px;
+  text-align: center;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 10px;
+  background: #1a1a2e;
+  border-radius: 10px;
+}
+
+.stats {
+  text-align: left;
+  font-weight: bold;
+  font-size: 15px;
+  color: #00ffcc;
+}
+
+.controls button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 4px;
+}
+
+#play-btn { background: #00ffcc; color: #0f0f1a; }
+#record-btn { background: #ff4757; color: white; }
+
+.board {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  background: #161625;
+  border: 2px solid #2f2f4f;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.lanes {
+  display: flex;
+  height: 100%;
+}
+
+.lane {
+  flex: 1;
+  border-right: 1px solid #252540;
+  position: relative;
+}
+
+.lane:last-child { border-right: none; }
+
+.lane.active {
+  background: linear-gradient(to top, rgba(0, 255, 204, 0.25), transparent);
+}
+
+.note {
+  position: absolute;
+  width: 86%;
+  left: 7%;
+  height: 20px;
+  background: #00ffcc;
+  border-radius: 4px;
+  box-shadow: 0 0 10px #00ffcc;
+}
+
+.lane:nth-child(2) .note,
+.lane:nth-child(3) .note {
+  background: #ff2a85;
+  box-shadow: 0 0 10px #ff2a85;
+}
+
+.hit-line {
+  position: absolute;
+  bottom: 70px;
+  width: 100%;
+  height: 4px;
+  background: #ffffff;
+  box-shadow: 0 0 8px #ffffff;
+}
+
+.key-pads {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  background: #1a1a2e;
+}
+
+.key-btn {
+  flex: 1;
+  background: transparent;
+  border: none;
+  border-top: 2px solid #2f2f4f;
+  border-right: 1px solid #2f2f4f;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.key-btn.active {
+  background: #00ffcc;
+  color: #0f0f1a;
+}
+
+#judgment {
+  position: absolute;
+  top: 40%;
+  width: 100%;
+  font-size: 28px;
+  font-weight: 900;
+  text-shadow: 0 0 10px rgba(0,0,0,0.8);
+  pointer-events: none;
+}
+
+.guide {
+  font-size: 12px;
+  color: #8888aa;
+  margin-top: 10px;
+}
+
+#record-box {
+  margin-top: 15px;
+  background: #1a1a2e;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+#record-box textarea {
+  width: 100%;
+  margin-top: 8px;
+  background: #0f0f1a;
+  color: #00ffcc;
+  border: 1px solid #2f2f4f;
+  padding: 6px;
+  font-family: monospace;
+}
+
+.hidden { display: none; }
